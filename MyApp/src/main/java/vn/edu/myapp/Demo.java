@@ -13,5 +13,8 @@ public class Demo {
     public static void main(String[] args){
         System.out.println("Hello World!");
         System.out.println("Hello World2");
+        int a = 10;
+        int b = 5;
+        System.out.println("ket qua la " + (a + b));
     }
 }
