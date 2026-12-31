@@ -17,6 +17,8 @@ public class Demo {
         //test 2
         int a = 10;
         int b = 5;
+        //test 1
+        //test 2
         if (a>0 && b >0)
             System.out.println("ket qua la " + (a + b));
         System.out.println("done");
